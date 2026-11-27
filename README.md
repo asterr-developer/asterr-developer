@@ -18,4 +18,5 @@
 | [Смета Mini App](https://github.com/asterr-developer/estimate-mini) | Каталог и заявки в Telegram, переписка через кабинет подрядчика | Laravel, Vue 3, Telegram Mini Apps SDK |
 | [B2B CRM](https://github.com/asterr-developer/b2b-crm) | Демо от заявки до бронирования, проверка резерва последнего номера и ИИ-разбор заявок | Laravel, Vue 3, PostgreSQL |
 
-[Telegram](https://t.me/asterrasterr)
+[Портфолио](https://asterr-developer.github.io/portfolio/) [Резюме](https://asterr-developer.github.io/portfolio/ASTERR_PORTFOLIO.pdf) [Telegram](https://t.me/asterrasterr) [Эл. Почта](mailto:asterr.developer@gmail.com) 
+
